@@ -8,7 +8,7 @@ import { defineConfig } from 'vite';
 export default defineConfig(() => {
   return {
     // GitHub Pages repository deployment
-    base: '/oldagehome/',
+    base: '/elderbabycare/',
 
     plugins: [
       react(),
